@@ -1,0 +1,52 @@
+# Compiler output
+*.o
+*.obj
+*.ko
+*.mod.c
+
+# Build results and executables
+*.exe
+*.out
+*.app
+*.dll
+*.lib
+
+# Debugging, scripts and temporary files
+*.pdb
+*.ilk
+*.dSYM/
+*.cachefile
+*.swp
+*~
+
+# Directories to ignore
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+build/
+.vs/
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# Environments
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Output Files
+*.csv
+*.mp4
